@@ -1,0 +1,14 @@
+Declined: Task: SAMOSA - $12
+Declined: Task: PANI PURI - $12
+Accepted: Task: PANI PURI - $12
+Completed: Task: SAMOSA - $12
+Completed: Task: SAMOSA - $12
+Accepted: Task: PANI PURI - $12
+Declined: Task: MOMO - $21
+Completed: Task: MOMO - $21
+Accepted: Task: PIZZA - $35
+Completed: Task: PIZZA - $35
+Completed: Task: MOMO - $21
+Accepted: Task: PANI PURI - $12
+Declined: Task: Burger - $22
+Completed: Task: SAMOSA - $12

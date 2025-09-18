@@ -1,0 +1,71 @@
+Ordered: MOMO - $21
+Canceled: MOMO - $21
+Ordered: MOMO - $21
+Ordered: PIZZA - $35
+Canceled: PIZZA - $35
+Canceled: MOMO - $21
+Ordered: PANI PURI - $12
+Canceled: PANI PURI - $12
+Ordered: MOMO - $21
+Parceled: PANI PURI - $12
+Parceled: MOMO - $21
+Delivered: PANI PURI - $12
+Parceled: PANI PURI - $12
+Ordered: PANI PURI - $12
+Parceled: PANI PURI - $12
+Parceled: PANI PURI - $12
+Parceled: SAMOSA - $12
+Parceled: PIZZA - $35
+Parceled: MOMO - $21
+Parceled: SAMOSA - $12
+Parceled: SAMOSA - $12
+Parceled: MOMO - $21
+Parceled: PIZZA - $35
+Parceled: SAMOSA - $12
+Parceled: PANI PURI - $12
+Parceled: PANI PURI - $12
+Parceled: MOMO - $21
+Ordered: MOMO - $21
+Canceled: MOMO - $21
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: MOMO - $21
+Parceled: SAMOSA - $12
+Ordered: MOMO - $21
+Parceled: MOMO - $21
+Canceled: MOMO - $21
+Parceled: PANI PURI - $12
+Ordered: MOMO - $21
+Ordered: PANI PURI - $12
+Parceled: PIZZA - $35
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: PIZZA - $35
+Ordered: PANI PURI - $12
+Ordered: PANI PURI - $12
+Ordered: PIZZA - $35
+Ordered: PIZZA - $35
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: PANI PURI - $12
+Ordered: PIZZA - $35
+Ordered: PANI PURI - $12
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: SAMOSA - $12
+Ordered: PIZZA - $35
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: PANI PURI - $12
+Ordered: SAMOSA - $12
+Ordered: PIZZA - $35
+Ordered: SAMOSA - $12 (Paid with cash: $12.0)
+Ordered: Burger - $22 (Paid with cash: $22.0)
+Canceled: Burger - $22
+Parceled: PANI PURI - $12
+Parceled: Burger - $22
+Parceled: SAMOSA - $12
+Parceled: PANI PURI - $12
+Ordered: SAMOSA - $12 (Paid with cash: $12.0)
+Parceled: Burger - $22
+Ordered: SAMOSA - $12 (Paid with cash: $100.0)

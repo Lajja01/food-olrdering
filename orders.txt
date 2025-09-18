@@ -1,0 +1,20 @@
+Order ID: da5106 | Item: PANI PURI - $12 | Status: Completed
+Order ID: 1740887723601 | PIZZA - $35 | Completed
+Order ID: 1740887833046 | PANI PURI - $12 | Completed
+Order ID: 1740894585634 | SAMOSA - $12 | Completed
+Order ID: 1740894589075 | PANI PURI - $12 | Completed
+Order ID: 1740894592166 | PIZZA - $35 | Completed
+Order ID: 1740894940909 | PANI PURI - $12 | Completed
+Order ID: 1740894943006 | PANI PURI - $12 | Completed
+Order ID: 1740894945715 | SAMOSA - $12 | Completed
+Order ID: 1740894948124 | SAMOSA - $12 | Completed
+Order ID: 1740895602888 | PIZZA - $35 | Completed
+Order ID: 1740895789635 | PANI PURI - $12 | Completed
+Order ID: 1740896161064 | SAMOSA - $12 | Completed
+Order ID: 1740896164353 | PANI PURI - $12 | Completed
+Order ID: 1740902507661 | SAMOSA - $12 | Pending
+Order ID: 1740903204814 | PIZZA - $35 | Pending
+Order ID: 1740927986843 | SAMOSA - $12 | Paid with cash | Pending
+Order ID: 1740928034783 | Burger - $22 | Paid with cash | Pending
+Order ID: 1741072108026 | SAMOSA - $12 | Paid with cash | Pending
+Order ID: 1758208839316 | SAMOSA - $12 | Paid with cash | Pending
